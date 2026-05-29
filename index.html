@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Buzzkill Privacy Policy</title>
+<style>
+  :root{--bg:#0f1922;--panel:#15212e;--line:#293a4b;--ink:#eef2f6;--muted:#93a4b5;--accent:#ffe600}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.6;padding:48px 20px 80px}
+  .wrap{max-width:720px;margin:0 auto}
+  .mark{width:38px;height:38px;border-radius:9px;background:var(--accent);color:#111;font-weight:800;font-size:24px;display:grid;place-items:center;transform:rotate(-4deg);margin-bottom:18px}
+  h1{font-size:30px;font-weight:800;margin-bottom:6px}
+  .date{color:var(--muted);font-size:14px;margin-bottom:28px}
+  h2{font-size:18px;font-weight:700;margin:28px 0 8px;color:var(--accent)}
+  p{margin-bottom:12px;color:var(--ink)}
+  ul{margin:0 0 12px 22px}
+  li{margin-bottom:6px}
+  a{color:var(--accent)}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-top:14px}
+  strong{color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mark">B</div>
+  <h1>Buzzkill Privacy Policy</h1>
+  <div class="date">Effective date: May 28, 2026</div>
+
+  <p>Buzzkill is a Chrome extension that highlights corporate jargon in Gmail, warns you before you send it, and ranks the jargon-heaviest senders in your inbox. This policy explains what the extension touches and where that information goes.</p>
+
+  <div class="panel">
+    <p style="margin-bottom:0"><strong>The short version:</strong> Everything Buzzkill does happens inside your own browser. No account, no server, no network requests. Your email content, the addresses you read, and your stats never leave your computer.</p>
+  </div>
+
+  <h2>What the extension accesses</h2>
+  <p>To do its job, Buzzkill reads the following while you use Gmail:</p>
+  <ul>
+    <li>The text of the email you currently have open, so it can highlight jargon and show plain-English swaps.</li>
+    <li>The text of a draft you are composing, so it can count jargon and warn you before you send.</li>
+    <li>The sender name and email address on messages you open, so it can build the worst-offenders leaderboard.</li>
+  </ul>
+
+  <h2>What it stores, and where</h2>
+  <p>Buzzkill saves the following using your browser's local storage (the <strong>storage</strong> permission). This data stays on the device and is not synced or uploaded:</p>
+  <ul>
+    <li>Your settings: feature toggles, highlight color, and any phrases you disable or add.</li>
+    <li>Usage stats: jargon caught, saves, leaks, streaks, and a seven-day activity recap.</li>
+    <li>A worst-offenders list: sender names and addresses paired with how often jargon appears in their email.</li>
+    <li>Your Buzzword Bingo card and win count.</li>
+    <li>Identifiers of messages already scanned, so the same email is not double-counted.</li>
+  </ul>
+
+  <h2>What it does NOT do</h2>
+  <ul>
+    <li>It does not send your email content, contacts, or stats to any server.</li>
+    <li>It does not make any network requests. There is no backend and no API.</li>
+    <li>It does not use analytics, tracking, or advertising tools.</li>
+    <li>It does not sell or share data with third parties, because no data ever leaves the device.</li>
+    <li>It does not read any site other than Gmail.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p><strong>storage:</strong> Used to save your settings and stats locally in the browser.</p>
+  <p><strong>Host access to mail.google.com:</strong> Buzzkill only runs on Gmail. This access lets it read the email and draft you are working with so it can highlight jargon and guard your sends. All of that processing happens inside the page.</p>
+
+  <h2>Removing your data</h2>
+  <p>Open the Buzzkill popup and use "Reset stats" to clear your usage data. Removing the extension from Chrome deletes everything it stored. There is nothing held anywhere else to delete.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can go to <a href="mailto:patrick@patrickfrank.com">patrick@patrickfrank.com</a>.</p>
+</div>
+</body>
+</html>
