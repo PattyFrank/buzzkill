@@ -1,0 +1,14 @@
+{
+  "_comment": "Buzzkill remote selector config. Host this at https://pattyfrank.github.io/buzzkill/selectors.json (same repo as privacy.html). Edit a chain and Buzzkill picks it up within 24h, no Web Store update needed. Remote entries are tried BEFORE the bundled defaults; bundled remain as a fallback. Keep the platform and key names exactly as below. To hot-fix a break: inspect the element in DevTools, copy a stable selector (prefer aria-label / role / data-* over class names), and put it FIRST in the relevant array.",
+  "gmail": {
+    "EMAIL_BODY": [".a3s", "[data-message-id] .ii.gt", "[data-message-id] [dir='ltr']"],
+    "MSG_WRAP": ["[data-message-id]", "[data-legacy-message-id]", ".adn", ".h7", ".gs"],
+    "SENDER": ["span.gD", "h3 span[email]", "span[email]", "[email]"],
+    "COMPOSE_BOX": ["[contenteditable=\"true\"][aria-label*=\"essage Body\"]", "[contenteditable=\"true\"][aria-label*=\"essage\"]", "[contenteditable=\"true\"][aria-label*=\"Body\"]", "[g_editable=\"true\"][contenteditable=\"true\"]", "[role=\"textbox\"][contenteditable=\"true\"]"],
+    "SEND_BUTTON": ["[role=\"button\"][aria-label*=\"Send\"]", "[role=\"button\"][data-tooltip*=\"Send\"]", "[role=\"button\"].T-I.aoO", "div[command=\"Send\"]"]
+  },
+  "linkedin": {
+    "POST": ["[data-testid=\"mainFeed\"] > div", "main [role=\"list\"] > div", "[data-testid=\"mainFeed\"] > *"],
+    "POST_TEXT": ["[data-testid=\"expandable-text-box\"]", ".update-components-text", ".break-words"]
+  }
+}

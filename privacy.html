@@ -25,12 +25,12 @@
 <div class="wrap">
   <div class="mark">B</div>
   <h1>Buzzkill Privacy Policy</h1>
-  <div class="date">Effective date: May 28, 2026</div>
+  <div class="date">Effective date: June 2, 2026</div>
 
-  <p>Buzzkill is a Chrome extension that highlights corporate jargon in Gmail, warns you before you send it, and ranks the jargon-heaviest senders in your inbox. This policy explains what the extension touches and where that information goes.</p>
+  <p>Buzzkill is a Chrome extension that highlights corporate jargon in Gmail and on LinkedIn, warns you before you send it, and ranks the jargon-heaviest senders in your inbox and the most corporate posters in your LinkedIn feed. This policy explains what the extension touches and where that information goes.</p>
 
   <div class="panel">
-    <p style="margin-bottom:0"><strong>The short version:</strong> Everything Buzzkill does happens inside your own browser. No account, no server, no network requests. Your email content, the addresses you read, and your stats never leave your computer.</p>
+    <p style="margin-bottom:0"><strong>The short version:</strong> Everything Buzzkill does to your content happens inside your own browser. No account, no server, no tracking. The one and only network request it makes is to fetch a small settings file on startup, and that request carries none of your data. Your email content, the posts you read, the addresses you read, and your stats never leave your computer.</p>
   </div>
 
   <h2>What the extension accesses</h2>
@@ -40,6 +40,7 @@
     <li>The text of a draft you are composing, so it can count jargon and warn you before you send.</li>
     <li>The sender name and email address on messages you open, so it can build the worst-offenders leaderboard.</li>
   </ul>
+  <p>On LinkedIn, Buzzkill reads the text of posts shown in your feed so it can highlight jargon there too. This reading happens inside the page, just like on Gmail, and nothing is sent anywhere.</p>
 
   <h2>What it stores, and where</h2>
   <p>Buzzkill saves the following using your browser's local storage (the <strong>storage</strong> permission). This data stays on the device and is not synced or uploaded:</p>
@@ -53,16 +54,22 @@
 
   <h2>What it does NOT do</h2>
   <ul>
-    <li>It does not send your email content, contacts, or stats to any server.</li>
-    <li>It does not make any network requests. There is no backend and no API.</li>
+    <li>It does not send your email content, the posts you read, your contacts, or your stats to any server.</li>
+    <li>It does not have a backend or an API. Its only network request is the one-way settings fetch described below, which sends none of your data.</li>
     <li>It does not use analytics, tracking, or advertising tools.</li>
-    <li>It does not sell or share data with third parties, because no data ever leaves the device.</li>
-    <li>It does not read any site other than Gmail.</li>
+    <li>It does not sell or share data with third parties, because none of your content ever leaves the device.</li>
+    <li>It does not read any site other than Gmail and LinkedIn.</li>
   </ul>
 
+  <h2>The settings fetch</h2>
+  <p>Gmail and LinkedIn rename their page structure often, which can stop Buzzkill from finding the right text to highlight. To keep working without a full extension update, Buzzkill fetches a small settings file from the developer's GitHub Pages site once when it starts up. This file only tells Buzzkill where to look on the page. The request is one-way: it asks for the file and nothing about you, your email, the posts you read, or your stats is attached or sent. If the fetch fails, Buzzkill falls back to the settings built into the extension.</p>
+
   <h2>Permissions</h2>
-  <p><strong>storage:</strong> Used to save your settings and stats locally in the browser.</p>
-  <p><strong>Host access to mail.google.com:</strong> Buzzkill only runs on Gmail. This access lets it read the email and draft you are working with so it can highlight jargon and guard your sends. All of that processing happens inside the page.</p>
+  <p><strong>storage:</strong> Saves your settings and stats locally in the browser. Nothing is synced or uploaded.</p>
+  <p><strong>Host access to mail.google.com (required):</strong> Buzzkill runs on Gmail by default. This access lets it read the email or draft you are working with so it can highlight jargon and guard your sends. All of that processing happens inside the page.</p>
+  <p><strong>Host access to linkedin.com (optional):</strong> LinkedIn support stays off until you turn it on in Settings. Only then does Buzzkill ask for permission to run on linkedin.com, where it reads the text of posts in your feed to highlight jargon. You can revoke it any time by turning LinkedIn back off, which removes the permission.</p>
+  <p><strong>Host access to the developer's GitHub Pages site:</strong> Used only for the one-way settings fetch described above. That request is made from the extension's own background process, not from your Gmail or LinkedIn tab, and carries nothing about you.</p>
+  <p><strong>scripting and background:</strong> Let Buzzkill switch LinkedIn support on or off when you toggle it, and run the small background process that performs the settings fetch.</p>
 
   <h2>Removing your data</h2>
   <p>Open the Buzzkill popup and use "Reset stats" to clear your usage data. Removing the extension from Chrome deletes everything it stored. There is nothing held anywhere else to delete.</p>
@@ -71,7 +78,7 @@
   <p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy can go to <a href="mailto:patrick@patrickfrank.com">patrick@patrickfrank.com</a>.</p>
+  <p>Questions about this policy can go to <a href="mailto:corporate@usebuzzkill.com">corporate@usebuzzkill.com</a>.</p>
 </div>
 </body>
 </html>
